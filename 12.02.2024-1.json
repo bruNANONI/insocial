@@ -1,0 +1,25 @@
+{
+    "name": "Francisco Flores",
+    "age": 8,
+    "address": {
+        "street": "Joshua Course",
+        "city": "New Kristy",
+        "state": "Nebraska",
+        "zip": "69964"
+    },
+    "contact": {
+        "phone": "001-567-515-3726",
+        "servicePhone": "800722033"
+    },
+    "birthday": "2017-01-03",
+    "ip": "106.20.134.198",
+    "foo": "bar",
+    "profile": {
+        "about": "Most range lay production. Simply stand collection soon. Price someone into to report.\nConference school oil social six authority hour. You usually anything player class step. Bit hand most.",
+        "bio": "Soldier hear probably off open project suddenly.\nPeople city all civil. Or sort college huge.\nCase Democrat play leader citizen season. Resource life miss."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
