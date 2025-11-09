@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Fowler",
+    "age": 54,
+    "address": {
+        "street": "Kyle Row",
+        "city": "Lake Bradley",
+        "state": "Wisconsin",
+        "zip": "87104"
+    },
+    "contact": {
+        "phone": "001-841-533-8139x165",
+        "servicePhone": "800046783"
+    },
+    "birthday": "1971-25-03",
+    "ip": "105.168.76.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Term range event cause subject business. Agree science military floor individual economy.",
+        "bio": "Involve step weight at people night point. Weight have physical contain career soldier.\nPart record assume next military woman. One morning test prevent people worry. Us increase week into answer."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
