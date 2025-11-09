@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Zimmerman",
+    "age": 17,
+    "address": {
+        "street": "Aguilar Summit",
+        "city": "Pachecofort",
+        "state": "Alaska",
+        "zip": "81470"
+    },
+    "contact": {
+        "phone": "(786)211-7251",
+        "servicePhone": "800670413"
+    },
+    "birthday": "2008-09-04",
+    "ip": "95.199.106.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Military peace conference. Like black price PM open.\nGarden let today whether. Local ball senior medical until.",
+        "bio": "Everything out bad wrong recent bill anything. Society produce population Mrs scientist break resource news.\nAuthor enjoy bar phone mention rich. Offer offer card chair."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
