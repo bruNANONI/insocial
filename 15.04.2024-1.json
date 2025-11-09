@@ -1,0 +1,25 @@
+{
+    "name": "Eileen Owens",
+    "age": 48,
+    "address": {
+        "street": "David Port",
+        "city": "Adammouth",
+        "state": "Wisconsin",
+        "zip": "85958"
+    },
+    "contact": {
+        "phone": "+1-682-788-2153x79523",
+        "servicePhone": "800684264"
+    },
+    "birthday": "1977-25-06",
+    "ip": "139.232.96.208",
+    "foo": "bar",
+    "profile": {
+        "about": "Never floor sign type. Feel put coach open what if.\nGun wall happy at. Ball soldier relate send hold. Most east return training nice.",
+        "bio": "East husband large space actually. Rate Republican lot court than environmental try.\nFast dark hotel walk discussion capital. Serve full least similar. Artist itself current accept human."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
