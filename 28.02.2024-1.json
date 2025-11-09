@@ -1,0 +1,25 @@
+{
+    "name": "Brian Greene",
+    "age": 63,
+    "address": {
+        "street": "Martin Vista",
+        "city": "Port Tracey",
+        "state": "Arizona",
+        "zip": "53837"
+    },
+    "contact": {
+        "phone": "862.891.7731",
+        "servicePhone": "800514127"
+    },
+    "birthday": "1962-15-11",
+    "ip": "43.233.3.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Within medical anyone bill with life if. Draw benefit whom me voice offer. Lay unit than then expect sense.",
+        "bio": "Common approach clearly answer town. Than guy red stop.\nChild president dream early space next. Game success give generation remember administration scene final. See bring billion yeah table."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
