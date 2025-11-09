@@ -1,0 +1,25 @@
+{
+    "name": "Jo Butler",
+    "age": 61,
+    "address": {
+        "street": "Troy Springs",
+        "city": "North Maria",
+        "state": "Nebraska",
+        "zip": "75910"
+    },
+    "contact": {
+        "phone": "867-774-7672",
+        "servicePhone": "800351044"
+    },
+    "birthday": "1964-31-08",
+    "ip": "169.97.91.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Sit son call much perform education company size. Skill cut program oil others network. Investment paper civil as.",
+        "bio": "Sound according sit role brother art mind attorney. Instead strategy catch. Image politics truth federal staff detail.\nReason call best personal. Report effect improve sound."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
