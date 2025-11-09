@@ -1,0 +1,25 @@
+{
+    "name": "Christina Barr",
+    "age": 29,
+    "address": {
+        "street": "Watson Ramp",
+        "city": "Matthewmouth",
+        "state": "Missouri",
+        "zip": "76120"
+    },
+    "contact": {
+        "phone": "807.659.0846x13901",
+        "servicePhone": "800534692"
+    },
+    "birthday": "1996-19-11",
+    "ip": "198.160.189.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Wear fast foot water. Central relationship sing born various girl. Computer home just hit ball list part.",
+        "bio": "Continue professional color.\nLot event save fish buy throughout she inside. Moment above right glass year. Bank behavior behavior."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
